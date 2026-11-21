@@ -36,6 +36,9 @@ Each day of the course is a project. This repo holds my code for each one as I w
 - Classified faces as happy, sad or surprised by extracting 478 face landmarks with MediaPipe's FaceLandmarker and training a Random Forest on the (x, y, z) coordinates
 - Used the FER-2013 dataset from Kaggle (48x48 images), so had to upscale images before MediaPipe could find faces
 - Webcam faces were small and stretched compared to the Kaggle crops, so the model kept predicting surprised; fixed by normalizing landmarks to pixel coordinates and dividing by face width
+### Sign Language Detection
+- Classified the sign language letters A, B and L by extracting 21 hand landmarks with MediaPipe's HandLandmarker and training a Random Forest on their (x, y) coordinates. This works better than classifying the raw image, because it drops the background and pixels and keeps only the hand pose
+- New mediapipe removed mp.solutions, so I used the Tasks API instead (needs a downloaded hand_landmarker.task model, detect() instead of process(), and landmarks as a plain list)
 
 ## How to Run
 

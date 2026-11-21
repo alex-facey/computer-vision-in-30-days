@@ -225,3 +225,8 @@ imageClassificationFeatureExtraction/data/
 emotionDetection/data/
 emotionDetection/data.txt
 emotionDetection/model
+
+signLanguageDetection/data/
+signLanguageDetection/data.pickle
+signLanguageDetection/model.p
+signLanguageDetection/models/
