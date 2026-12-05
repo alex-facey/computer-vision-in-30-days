@@ -39,6 +39,10 @@ Each day of the course is a project. This repo holds my code for each one as I w
 ### Sign Language Detection
 - Classified the sign language letters A, B and L by extracting 21 hand landmarks with MediaPipe's HandLandmarker and training a Random Forest on their (x, y) coordinates. This works better than classifying the raw image, because it drops the background and pixels and keeps only the hand pose
 - New mediapipe removed mp.solutions, so I used the Tasks API instead (needs a downloaded hand_landmarker.task model, detect() instead of process(), and landmarks as a plain list)
+### Pneumonia Classifier
+- Built a Streamlit web app that takes an uploaded chest x-ray and classifies it as pneumonia or normal, using a model trained with Teachable Machine
+- The model was biased toward pneumonia (only ~30% of normal images classified correctly), so instead of argmax it only predicts pneumonia above 0.95 confidence, which brought normal accuracy up to ~70%
+- Newer Keras can't load the Teachable Machine .h5 model, so I loaded it with tf_keras instead
 
 ## How to Run
 
