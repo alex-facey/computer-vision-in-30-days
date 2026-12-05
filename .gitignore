@@ -230,3 +230,5 @@ signLanguageDetection/data/
 signLanguageDetection/data.pickle
 signLanguageDetection/model.p
 signLanguageDetection/models/
+
+pneumoniaClassifier/data/

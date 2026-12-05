@@ -1,0 +1,5 @@
+numpy==2.2.6
+streamlit==1.68.0
+Pillow==12.1.0
+tensorflow==2.22.0
+tf-keras==2.22.0
